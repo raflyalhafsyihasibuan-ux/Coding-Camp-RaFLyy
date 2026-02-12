@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio RaFLyy - Cinematic Kalem</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- AOS for scroll animations -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===== Body & Background ===== */
+body{
+    font-family:'Poppins',sans-serif;
+    background:#111;
+    color:#eee;
+    scroll-behavior:smooth;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+    background:rgba(20,20,20,0.95);
+    border-bottom:1px solid #880000;
+}
+.navbar-brand{
+    font-family:'Bebas Neue';
+    letter-spacing:2px;
+}
+.nav-link:hover{
+    color:#ff4d4d !important;
+}
+
+/* ===== Hero ===== */
+.hero{
+    padding:100px 0;
+}
+.hero h1{
+    font-family:'Bebas Neue';
+    font-size:4rem;
+    color:#ff4d4d;
+    text-shadow:0 0 10px rgba(255,77,77,0.6);
+}
+.hero h2{
+    color:#ddd;
+}
+.hero img{
+    border:3px solid #880000;
+    box-shadow:0 0 20px rgba(136,0,0,0.5);
+    border-radius:10px;
+}
+
+/* ===== Section Titles ===== */
+.section{
+    padding:80px 0;
+}
+.section-title{
+    font-family:'Bebas Neue';
+    color:#ff4d4d;
+    margin-bottom:30px;
+    letter-spacing:2px;
+    text-align:center;
+}
+
+/* ===== Skill Bars ===== */
+.progress{
+    height:18px;
+    background:#222;
+    border:1px solid #880000;
+    border-radius:10px;
+}
+.progress-bar{
+    background:linear-gradient(90deg,#880000,#ff4d4d);
+}
+
+/* ===== Project Frame / Bingkai ===== */
+.project-frame{
+    background:#1a1a1a;
+    padding:12px;
+    border:4px solid #880000;
+    border-radius:12px;
+    text-align:center;
+    transition:0.3s;
+}
+.project-frame:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 20px rgba(255,77,77,0.5);
+}
+
+.project-card{
+    overflow:hidden;
+    border-radius:8px;
+    aspect-ratio:1/1;
+    background:#222;
+}
+.project-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.4s;
+}
+.project-card img:hover{
+    transform:scale(1.05);
+}
+
+.project-desc{
+    margin-top:10px;
+    font-family:'Courier New', monospace;
+    font-size:0.9rem;
+    color:#ccc;
+}
+
+/* CONTACT FORM */
+.contact-form{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:12px;
+    border:2px solid #880000;
+    position:relative;
+}
+.contact-form input, .contact-form textarea{
+    background:#222;
+    color:#eee;
+    border:1px solid #880000;
+    border-radius:8px;
+    padding:10px;
+}
+.contact-form input:focus, .contact-form textarea:focus{
+    outline:none;
+    border-color:#ff4d4d;
+    box-shadow:0 0 10px rgba(255,77,77,0.4);
+}
+.contact-form button{
+    background:#880000;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:0.3s;
+}
+.contact-form button:hover{
+    background:#ff4d4d;
+    box-shadow:0 0 15px rgba(255,77,77,0.5);
+}
+
+
+/* ===== Footer ===== */
+footer{
+    background:#111;
+    border-top:1px solid #880000;
+    padding:40px 0 20px;
+    color:#aaa;
+    text-align:center;
+}
+
+/* ===== Responsive adjustments ===== */
+@media(max-width:768px){
+    .hero h1{
+        font-size:3rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+    <a class="navbar-brand" href="#">RaFLyy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Saya</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projek">Project</a></li>
+            <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="beranda" class="hero section">
+<div class="container mt-5">
+<div class="row align-items-center">
+    <div class="col-md-6 text-center mb-4" data-aos="fade-right">
+        <img src="IMG/ava.jpg" class="img-fluid" width="300">
+    </div>
+    <div class="col-md-6" data-aos="fade-left">
+        <h1>PORTOFOLIO</h1>
+        <h2><span style="color:#ff4d4d;">RaFLyy</span> Hasibuan</h2>
+        <p class="lead">MANGA ARTIST</p>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- ===== TENTANG SAYA ===== -->
+<section id="tentang" class="section">
+<div class="container">
+<h2 class="section-title" data-aos="fade-up">Tentang Saya</h2>
+<p data-aos="fade-up">
+Halo! Nama saya <strong>RaFLyy Hasibuan</strong>, seorang kreator muda dengan passion besar di dunia seni visual, khususnya <strong>ilustrasi dan manga art</strong>.  
+Saya memulai perjalanan seni sejak kecil, sering menyalurkan emosi dan cerita melalui gambar. Selama bertahun-tahun saya mengasah kemampuan dalam menggambar karakter, ekspresi wajah, komposisi panel, dan dunia cerita yang hidup.  
+</p>
+<p data-aos="fade-up">
+Karya saya terinspirasi dari gaya manga klasik Jepang, namun saya selalu mencoba menambahkan sentuhan personal yang membuat setiap karakter unik dan mudah diingat.  
+Selain menggambar, saya juga tertarik pada storytelling, sehingga setiap ilustrasi atau project saya sering memiliki narasi tersendiri yang bisa dinikmati penonton.
+</p>
+<p data-aos="fade-up">
+Saya terbiasa menggunakan berbagai software profesional untuk digital art dan character design, serta selalu belajar teknik baru untuk membuat karya lebih dinamis dan detail.  
+Sebagai kreator muda, saya percaya seni adalah media untuk menyampaikan cerita, membangkitkan emosi, dan menciptakan dunia yang menginspirasi.
+</p>
+</div>
+</section>
+
+<!-- ===== SOFTWARE / SKILL ===== -->
+<section class="section">
+<div class="container">
+<h2 class="section-title" data-aos="fade-up">Software & Skill</h2>
+
+<p>Digital Drawing</p>
+<div class="progress mb-3" data-aos="fade-right">
+    <div class="progress-bar" style="width:90%"></div>
+</div>
+
+<p>Character Design</p>
+<div class="progress mb-3" data-aos="fade-right">
+    <div class="progress-bar" style="width:85%"></div>
+</div>
+
+<p>Storyboarding & Layout</p>
+<div class="progress" data-aos="fade-right">
+    <div class="progress-bar" style="width:80%"></div>
+</div>
+
+</div>
+</section>
+
+<!-- ===== PROJECT ===== -->
+<section id="projek" class="section">
+<div class="container">
+<h2 class="section-title" data-aos="fade-up">Project Saya</h2>
+<div class="row g-4 mt-4">
+
+    <!-- Project 1 -->
+    <div class="col-12 col-sm-6 col-md-3" data-aos="zoom-in">
+        <div class="project-frame">
+            <div class="project-card">
+                <img src="IMG/manga1.jpg" alt="Project 1">
+            </div>
+            <p class="project-desc">Project 1: Gaya karakter manga klasik, fokus pada ekspresi emosional dan detail wajah yang hidup.</p>
+        </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="col-12 col-sm-6 col-md-3" data-aos="zoom-in">
+        <div class="project-frame">
+            <div class="project-card">
+                <img src="IMG/manga2.jpg" alt="Project 2">
+            </div>
+            <p class="project-desc">Project 2: Ilustrasi dinamis, shading halus, komposisi menarik, cocok untuk cover komik.</p>
+        </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="col-12 col-sm-6 col-md-3" data-aos="zoom-in">
+        <div class="project-frame">
+            <div class="project-card">
+                <img src="IMG/manga3.jpg" alt="Project 3">
+            </div>
+            <p class="project-desc">Project 3: Storyboard panel, layout rapi, menekankan flow cerita yang jelas dan mudah diikuti.</p>
+        </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="col-12 col-sm-6 col-md-3" data-aos="zoom-in">
+        <div class="project-frame">
+            <div class="project-card">
+                <img src="IMG/manga4.jpg" alt="Project 4">
+            </div>
+            <p class="project-desc">Project 4: Character design untuk komik original, lengkap dengan kostum, aksesoris, dan ekspresi unik.</p>
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontak" class="section">
+<div class="container">
+<h2 class="section-title">Kontak</h2>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form id="contactForm" class="contact-form">
+            <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Masukkan email Anda" required>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Pesan</label>
+                <textarea class="form-control" id="message" rows="5" placeholder="Tulis pesan Anda" required></textarea>
+            </div>
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </div>
+</div>
+</div>
+</section>
+
+
+<!-- ===== FOOTER ===== -->
+<footer id="kontak">
+<div class="container">
+    <h3 class="section-title">Kontak</h3>
+    <p><strong>Whatsapp:</strong> 0853 xxxx xxxx</p>
+    <p><strong>Email:</strong> @gmail.com</p>
+    <p><strong>Alamat:</strong> Aie Joman</p>
+    <hr style="border-color:#880000;">
+    <p style="color:#aaa;">Copyright 2026 - Coding Camp Universitas Royal</p>
+</div>
+</footer>
+
+<!-- ===== Scripts ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:1000});
+</script>
+
+</body>
+</html>
